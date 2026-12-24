@@ -1,4 +1,14 @@
 # MedLane London 7
+## 📸 Website Screenshots
+
+![Home Page](<home page .png>)
+![Inventory](<Inventory page .png>)
+![Directions & Map](<direction&map page .png>)
+![Area Map](<erea's map page .png>)
+![Mobile Home](<mobile home page .png>)
+![Mobile List](<mobile list page .png>)
+![Mobile Map](<mobile map .png>)
+![Product Guide](<pip product guid .png>)
 
 A local pharmacy directory and product finder with a separate collection sandbox and branch workspace. See START-HERE.txt for credentials and Mac instructions. Extract the project and run `npm ci && npm start` with Node 22+. Open http://localhost:4000. The included web build works after installing server dependencies. Source edits need `npm run build`. Run `npm test` for isolated unit and integration tests.
 
