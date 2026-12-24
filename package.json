@@ -1,0 +1,24 @@
+{
+  "name": "medlane",
+  "version": "7.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "test": "node --test tests/*.test.js",
+    "setup": "npm run build",
+    "evidence": "node scripts/evidence.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}

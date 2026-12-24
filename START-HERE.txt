@@ -1,0 +1,28 @@
+MedLane London 7
+================
+1. Extract the entire archive. Keep the previous version in another folder.
+2. On your Mac, open Terminal. Type cd followed by a space. Drag the new
+   medlane folder from Finder into Terminal and press Return.
+3. Run npm ci && npm start
+4. Open http://localhost:4000 and leave Terminal running. Stop with Ctrl+C.
+   On later launches, run npm start in the same folder.
+
+Alternatively run bash start-mac.command in the extracted folder.
+If another version is running, stop it with Ctrl+C or use PORT=4100 npm start
+and open http://localhost:4100. Use one hostname throughout the session.
+
+Use Node 22 or newer with npm. The built client is included. Do not open
+index.html directly. Cookies must be enabled. Register a new customer with
+an email address and a password of at least ten characters. Keep local test
+accounts separate from personal accounts.
+
+Local sample accounts
+Customer           customer@medlane.demo
+Owner              owner@medlane.demo
+Riverside owner    riverside@medlane.demo
+Test password      MedLaneDemo!2026
+
+The London directory uses recorded OpenStreetMap places. Confirm stock by
+phone. Sample inventory and checkout use local test data. No money, real
+orders, delivery or clinical appointments are processed. Keep this build
+on localhost. Do not enter sensitive or real payment information.

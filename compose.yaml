@@ -1,0 +1,11 @@
+services:
+  medlane:
+    build: .
+    ports:
+      - "127.0.0.1:4000:4000"
+    environment:
+      STRIPE_TEST_APPROVED: "false"
+    volumes:
+      - medlane-data:/app/server/data
+volumes:
+  medlane-data:

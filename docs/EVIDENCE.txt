@@ -1,0 +1,15 @@
+
+> medlane@7.0.0 evidence
+> node scripts/evidence.mjs
+
+London extract { n: 1234, phone: 241, hrs: 260, both: 70 }
+search?q=ibuprofen 200 8902993 JSON bytes
+search?q=ibuprofen&catalogOnly=1 200 13635 JSON bytes
+v7/places?radius=2 200 19092 JSON bytes
+v7/sample/42 200 79772 JSON bytes
+Scoped scenario, combined bytes 112499
+Pack 42 {
+  name: 'Flarin Joint and Muscular Pain Relief 200mg Ibuprofen - 16 Soft Capsules'
+}
+paracetamol 50 mg [ [ 'results', 0 ], [ 'suggestions', 0 ] ]
+paracetamol 500mg [ [ 'results', 2 ], [ 'suggestions', 0 ] ]

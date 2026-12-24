@@ -1,0 +1,8 @@
+medicines 78
+pharmacies 1236
+inventory 77158
+stock_batches 20
+users 3
+organizations 2
+integrity [ { integrity_check: 'ok' } ]
+foreign keys []

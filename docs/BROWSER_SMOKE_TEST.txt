@@ -1,0 +1,65 @@
+home 1360 []
+products 1360 []
+footer 1360 []
+search 1360 []
+detail 1360 []
+guide 1360 []
+find 1360 []
+results 1360 []
+finder 1360 []
+map 1360 []
+full 1360 []
+RESTORED Panadol Actifast Soluble Tablets - 24 Tablets
+directory 1360 []
+register 1360 []
+PASS registration, save and reload
+PASS fresh login and saved item
+owner 1360 []
+inventory 1360 []
+width390 390 []
+mfind 390 []
+mlist 390 []
+mmap 390 []
+mguide 390 []
+msample 390 []
+width820 820 []
+width1280 1280 []
+start
+.head6 .identity6
+dialog form .btn
+.actions7 button
+.v5-select-list button
+.v5-select-list button
+button:has-text("Compare collection options")
+planner 1360 []
+.head6 .brand
+.v4-autocomplete button
+.v4-product-modal button:has-text("Add to basket")
+[aria-label="Open basket"]
+checkout 1360 []
+button:has-text("Place test order")
+button:has-text("Continue to test payment")
+button:has-text("Simulate payment confirmation")
+button:has-text("View my orders")
+button:has-text("Download training receipt")
+PASS planner, simulated checkout, training receipt
+Walking Choosing a mode sends both points to FOSSGIS for routing.
+Walk
+Cycle
+Drive
+Directions ↗
+Walk · 5 min · 0.37 km · 03:03 London · Scheduled closed on arrival
+walk 1360 []
+Cycling Choosing a mode sends both points to FOSSGIS for routing.
+Walk
+Cycle
+Drive
+Directions ↗
+Cycle · 5 min · 0.39 km · 03:02 London · Scheduled closed on arrival
+Driving Choosing a mode sends both points to FOSSGIS for routing.
+Walk
+Cycle
+Drive
+Directions ↗
+Drive · 2 min · 0.53 km · 03:00 London · Scheduled closed on arrival
+drive 1360 []
